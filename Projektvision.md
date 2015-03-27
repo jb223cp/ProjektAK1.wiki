@@ -43,4 +43,4 @@ Privata personer som vill en enkel e-handel lösning utan många förvirrande eg
 
 WebshopClick kommer att vara en webb applikation utvecklat i ASP.NET Web Forms, och kommer att hantera data på MS SQL Server 2008. Användargränssnitt kommer att bli gjord i Adobe Photoshop (eller andra tekniker som behandlas i Gränssnittsutveckling kurs). En viss del funktionalitet kommer att utvecklas i Javascript. Jag vill använda nämnda tekniker för att fördjupa min kunskap i kurserna som jag redan har läst, men en del funktionalitet i ASP.NET kommer att bli något som inte behandlats under ASP.NET Web Forms kursen. Vissa nya tekniker inom ASP.NET kommer att användas. Användning av chart kontroller, och användning av hashing av lösenordet (om det implementeras ett inloggning system).
 
-Skriven av Jasmin Bejtovic, Webbprogrammerare 2014-Distans
+_Skapad av Jasmin Bejtovic, Webbprogrammerare 2014-Distans_
