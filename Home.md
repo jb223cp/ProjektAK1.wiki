@@ -3,6 +3,7 @@
 * [Risklista](Risklista)
 
 ## Iterationsplaner (Sprint Backlogs)
+* [Iteration -1](Iterationsplan--1)
 * [Iteration 0](Iterationsplan-0)
 * [Iteration 1](Iterationsplan-1)
 * [Iteration 2](Iterationsplan-2)
@@ -15,15 +16,16 @@
 
 ## Tidsrapporter
 * Sammanställning av tidsrapporter
-* [Tidsrapport Iteration -1](Iterationsplan-0#tidsrapport)
-* [Tidsrapport Iteration -1](Iterationsplan-1#tidsrapport)
-* [Tidsrapport Iteration -1](Iterationsplan-2#tidsrapport)
-* [Tidsrapport Iteration -1](Iterationsplan-3#tidsrapport)
-* [Tidsrapport Iteration -1](Iterationsplan-4#tidsrapport)
-* [Tidsrapport Iteration -1](Iterationsplan-5#tidsrapport)
-* [Tidsrapport Iteration -1](Iterationsplan-6#tidsrapport)
-* [Tidsrapport Iteration -1](Iterationsplan-7#tidsrapport)
-* [Tidsrapport Iteration -1](Iterationsplan-8#tidsrapport)
+* [Tidsrapport Iteration -1](Iterationsplan--1#tidsrapport)
+* [Tidsrapport Iteration 0](Iterationsplan-0#tidsrapport)
+* [Tidsrapport Iteration 1](Iterationsplan-1#tidsrapport)
+* [Tidsrapport Iteration 2](Iterationsplan-2#tidsrapport)
+* [Tidsrapport Iteration 3](Iterationsplan-3#tidsrapport)
+* [Tidsrapport Iteration 4](Iterationsplan-4#tidsrapport)
+* [Tidsrapport Iteration 5](Iterationsplan-5#tidsrapport)
+* [Tidsrapport Iteration 6](Iterationsplan-6#tidsrapport)
+* [Tidsrapport Iteration 7](Iterationsplan-7#tidsrapport)
+* [Tidsrapport Iteration 8](Iterationsplan-8#tidsrapport)
 
 ## Testning
 * [Testspecifikation](Testspecifikation)
