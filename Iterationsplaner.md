@@ -1,4 +1,4 @@
-* [Iteration -1](Iterationsplan--1)
+* [Iteration -minus1](Iterationsplan- minus1)
 * [Iteration 0](Iterationsplan-0)
 * [Iteration 1](Iterationsplan-1)
 * [Iteration 2](Iterationsplan-2)
