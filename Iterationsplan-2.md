@@ -6,6 +6,20 @@ Jag måste förbättra på att göra dokumentationen kontinuerligt. Databasen ä
 ####Mål
 
 Syftet med denna iteration är att göra färdigt lagrade procedurer som ska hjälpa mig implementera klasser på BLL och DAL nivå. Jag ska lägga mer tid på dokumentationen.
+###Mål
+Syftet med denna iteration är att en inloggad användaren ska kunna gilla ett inlägg. Leverans till driftsmiljön skall också gå smidigare.
+
+|Krav|Uppgift|Status|Skattad tid|Verklig tid|
+|----|-------|------|----------:|----------:|
+
+|1 – Körbara versionen|Gör första körbara versionen av appen|-|2||	
+|1.1 – Lagrade procedurer|-|8||	
+|1.2 – Fortsatt implementering av DAL och BLL klasser|-|8||
+|1.2 – Presentationslager|-|8||	
+
+|||Summa|24||
+|||Tid sedan föregående iteration||--|
+|||Tid totalt i projektet||53|
 
 ####Tidsrapport
 
