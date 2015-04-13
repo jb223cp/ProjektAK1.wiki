@@ -5,9 +5,8 @@ Jag måste förbättra på att göra dokumentationen kontinuerligt. Databasen ä
 
 ####Mål
 
-Syftet med denna iteration är att göra färdigt lagrade procedurer som ska hjälpa mig implementera klasser på BLL och DAL nivå. Jag ska lägga mer tid på dokumentationen.
-###Mål
-Syftet med denna iteration är att en inloggad användaren ska kunna gilla ett inlägg. Leverans till driftsmiljön skall också gå smidigare.
+Syftet med denna iteration är att göra färdigt lagrade procedurer som ska hjälpa mig implementera klasser på BLL och DAL nivå. Jag ska lägga mer tid på dokumentationen. En körbar version ska bli implementerad i mån av tid.
+
 
 
 
