@@ -13,9 +13,9 @@ Syftet med denna iteration är att en inloggad användaren ska kunna gilla ett i
 |----|-------|------|----------:|----------:|
 
 |1 – Körbara versionen|Gör första körbara versionen av appen|-|2||	
-|1.1 – Lagrade procedurer|-|8||	
-|1.2 – Fortsatt implementering av DAL och BLL klasser|-|8||
-|1.2 – Presentationslager|-|8||	
+|1.1 – Lagrade procedurer|-|8||	|
+|1.2 – Fortsatt implementering av DAL och BLL klasser|-|8|||
+|1.2 – Presentationslager|-|8||	|
 
 |||Summa|24||
 |||Tid sedan föregående iteration||--|
