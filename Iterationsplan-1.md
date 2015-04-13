@@ -21,5 +21,5 @@ Syftet med denna iteration är att göra färdigt allt som krävs kring dokument
 |0 – Elaboration |Implementation av databasen|Färdigt|4|6|
 |0 – Elaboration |Implementation av app strukturen|Färdigt|3|3|
 | | |Summa|20|12|
-| | |Tid sedan föregående iteration|--|--|
-| | |Tid totalt i projektet|27|24|
+| | |Tid sedan föregående iteration|--|24|
+| | |Tid totalt i projektet|27|53|
