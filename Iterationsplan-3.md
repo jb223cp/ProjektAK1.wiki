@@ -20,3 +20,17 @@ Eftersom jag har full fungerande version mot en tabell, och mycket av koden är 
 | | |Summa|19|--|
 | | |Tid sedan föregående iteration|20|19|
 | | |Tid totalt i projektet|80|72|
+
+###Mål
+Syftet med denna iteration är att en användaren (nivå administratör) ska kunna anpassa systemet och publicera produkter .
+
+|Krav|Uppgift|Status|Skattad tid|Verklig tid|
+|----|-------|------|----------:|----------:|	
+|5.1 |Lagrade procedurer|Ej påbörjad|4|	
+|5.2 |BLL,DAL och code behind|Ej påbörjad|8|2|	
+|5.3 |Presentations läger|Ej påbörjad|6|4|
+|7 – |Dokumentation|Ej påbörjad|4||	
+|…|…|…|…|…|
+|||Summa|22||
+|||Tid sedan föregående iteration|||
+|||Tid totalt i projektet|80|73|
