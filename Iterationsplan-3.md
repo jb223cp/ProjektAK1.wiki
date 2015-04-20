@@ -15,8 +15,8 @@ Eftersom jag har full fungerande version mot en tabell, och mycket av koden är 
 |0 – Elaboration |Fortsatt Implementering av högrisk teknik och högrisk krav.|påbörjat|12|1|
 |0 – Elaboration |Testspecifikation med testfall påbörjas|Ej påbörjat|4|2|	
 |0 – Elaboration |Systemtest och testrapport|Ej påbörjat|2|…|
-|0 – Elaboration |Börja implementering av lagrade procedurer|färdigt|4|6|
-|0 – Elaboration |Implementering av första körbara versionen|färdigt|4|6|
+|5 – CRUD |Börja implementering av lagrade procedurer|färdigt|4|6|
+|5 – CRUD |Implementering av första körbara versionen|färdigt|4|6|
 | | |Summa|19|--|
 | | |Tid sedan föregående iteration|20|19|
 | | |Tid totalt i projektet|80|72|
