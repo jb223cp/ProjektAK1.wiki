@@ -11,7 +11,7 @@ Eftersom jag har fullt fungerande version mot en tabell, och mycket av koden är
 |----|-------|------|----------:|----------:|
 |0 – Elaboration|Handledarmöte med leverans och presentation av förra veckans arbete; vision, implementation, iterationsplan och tidsrapport. |Färdigt|1|1|
 |0 – Elaboration |Kontinuerligt arbete med dokumentation|påbörjat|10|4|
-|0 – Elaboration |Fortsatt Implementering av högrisk teknik och högrisk krav.|påbörjat|12||
+|0 – Elaboration |Fortsatt Implementering av högrisk teknik och högrisk krav.|påbörjat|12|2|
 |0 – Elaboration |Testspecifikation med testfall påbörjas|Ej påbörjat|4||	
 |0 – Elaboration |Systemtest och testrapport|Ej påbörjat|2|…|
 |5 – CRUD |Börja implementering av lagrade procedurer|färdigt|4|6|
