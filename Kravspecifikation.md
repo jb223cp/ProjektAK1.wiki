@@ -4,7 +4,7 @@
 * Dokumentation
 * Leveransvillkor
 
-## Funktionella Högriskkrav
+# Funktionella Högriskkrav
 | Nr | Beskrivning | Status |
 |----|:------------|--------|
 | 1  | Sök funktion för produkter  | Ej påbörjad |
