@@ -33,4 +33,4 @@ Syftet med denna iteration är att en användaren (nivå administratör) ska kun
 |…|…|…|…|…|
 |||Summa|22||
 |||Tid sedan föregående iteration|||
-|||Tid totalt i projektet|80|73|
+|||Tid totalt i projektet|100|94|
