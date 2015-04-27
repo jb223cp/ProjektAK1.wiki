@@ -1,6 +1,6 @@
 ####Analys av föregående iteration
 
-Jag försökte implementera TabStrip med MultiView kontrollerna i mitt program men eftersom det tog mer tid än väntad, landade jag på en annan version av navigation. Alla tabeller i WebShopAdmin delen för egenskaperna har implementerat CRUD. Jag har påbörjat implementera delen för att spara artiklar (ladda upp bilder och spara information i databasen). Statistik och beställningar kommer att implementeras då jag har en fungerande version av WebShop del i systemet. Jag är inte helt nöjd med den föregående iteration, eftersom jag förväntade mig bli klar med delen för produkter (minst).
+Jag försökte implementera TabStrip med MultiView kontrollerna i mitt program men eftersom det tog mer tid än väntat landade jag på en annan version av navigationen. Alla tabeller i WebShopAdmin delen för egenskaperna har implementerat CRUD. Jag har påbörjat implementera delen för att spara artiklar (ladda upp bilder och spara information i databasen). Statistik och beställningar kommer att implementeras då jag har en fungerande version av WebShop del i systemet. Jag är inte helt nöjd med den föregående iterationen, eftersom jag förväntade mig att bli klar med delen för produkterna (minst).
 
 ####Mål
 Min plan är att bli färdig med delen för produkter på båda två delar WebShopAdmin och WebShop.
