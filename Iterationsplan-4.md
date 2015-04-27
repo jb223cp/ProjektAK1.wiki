@@ -12,8 +12,8 @@ Min plan är att bli färdig med delen för produkter på båda två delar WebSh
 |5.3 |Presentations läger, inläsning, Test (TabStrip,MultiPage)|Avbruten|0|4|	
 |5.1 |Lagrade procedurer|Färdigt|4|3|	
 |5.2 |BLL,DAL och code behind|Färdigt|8|10|	
-|5.3 |Presentations läger|Ej påbörjad|6|3|
-|7   |Dokumentation|Ej påbörjad|4|2|	
+|5.3 |Presentations läger|Färdigt|6|3|
+|7   |Dokumentation|Färdigt|4|2|	
 |…|…|…|…|…|
 |||Summa|22|22|
 |||Tid sedan föregående iteration|||
@@ -24,7 +24,7 @@ Syftet med denna iteration är att en användaren (nivå administratör) ska kun
 
 |Krav|Uppgift|Status|Skattad tid|Verklig tid|
 |----|-------|------|----------:|----------:|	
-|7 |Lagrade procedurer|påbörjad|3|	
+|7 |Lagrade procedurer|påbörjad(bara paging kvar)|3|	
 |7.1 |BLL,DAL och code behind|påbörjad|8||	
 |7.1 |Presentations läger|påbörjad|3||
 |7.1 |BLL,DAL och code behind|Ej påbörjad|3||	
