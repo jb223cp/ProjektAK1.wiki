@@ -1,35 +1,36 @@
 ####Analys av föregående iteration
 
-Jag fortsatte jobba med mitt projekt. Jag följde rekommendationen från sista handledartillfälle och gjorde färdigt en fullt fungerande version och gränssnitt mot en tabell i databasen. Några lagrade procedurer är färdiga och jag har manuellt testat dem. Min förväntning var att jag skulle göra flera lagrade procedurer, men vissa problem gjorde att jag fastnade några timmar (appUser permissions). Min dokumentation är förbättrat vilket jag ser som positivt, men är fortfarande inte på nivån som jag önskar (det finns några oklarheter kring tester).
+Jag försökte implementera TabStrip med MultiView kontrollerna i mitt program men eftersom det tog mer tid än väntad, landade jag på en annan version av navigation. Alla tabeller i WebShopAdmin delen för egenskaperna har implementerat CRUD. Jag har påbörjat implementera delen för att spara artiklar (ladda upp bilder och spara information i databasen). Statistik och beställningar kommer att implementeras då jag har en fungerande version av WebShop del i systemet. Jag är inte helt nöjd med den föregående iteration, eftersom jag förväntade mig bli klar med delen för produkter (minst).
 
 ####Mål
+Min plan är att bli färdig med delen för produkter på båda två delar WebShopAdmin och WebShop.
 
-Eftersom jag har fullt fungerande version mot en tabell, och mycket av koden är redundant så stoppar inget mig att implementera gränssnitt (med DAL och BLL klasser) mot alla tabeller för WebshopAdmin del i systemet (förutom delen för inloggning). En optimistisk plan är att implementera en version av systemet som ska visa produkter för köpare.
 ####Tidsrapport
 
 |Krav|Uppgift|Status|Skattad tid|Verklig tid|
 |----|-------|------|----------:|----------:|
-|0 – Elaboration|Handledarmöte med leverans och presentation av förra veckans arbete; vision, implementation, iterationsplan och tidsrapport. |Färdigt|1|1|
-|0 – Elaboration |Kontinuerligt arbete med dokumentation|påbörjat|10|4|
-|0 – Elaboration |Fortsatt Implementering av högrisk teknik och högrisk krav.|påbörjat|12|2|
-|0 – Elaboration |Testspecifikation med testfall påbörjas|Ej påbörjat|4||	
-|0 – Elaboration |Systemtest och testrapport|Ej påbörjat|2|…|
-|5 – CRUD |Börja implementering av lagrade procedurer|färdigt|4|6|
-|5 – CRUD |Implementering av första körbara versionen|färdigt|4|6|
-| | |Summa|19|--|
-| | |Tid sedan föregående iteration|20|19|
-| | |Tid totalt i projektet|80|72|
+|5.3 |Presentations läger, inläsning, Test (TabStrip,MultiPage)|Avbruten|0|4|	
+|5.1 |Lagrade procedurer|Färdigt|4|3|	
+|5.2 |BLL,DAL och code behind|Färdigt|8|10|	
+|5.3 |Presentations läger|Ej påbörjad|6|3|
+|7   |Dokumentation|Ej påbörjad|4|2|	
+|…|…|…|…|…|
+|||Summa|22|22|
+|||Tid sedan föregående iteration|||
+|||Tid totalt i projektet|122|116|
 
 ###Mål
-Syftet med denna iteration är att en användaren (nivå administratör) ska kunna anpassa systemet och publicera produkter .
+Syftet med denna iteration är att en användaren (nivå administratör) ska kunna publicera produkter  och att produkterna kommer att visas på WebShopen.
 
 |Krav|Uppgift|Status|Skattad tid|Verklig tid|
 |----|-------|------|----------:|----------:|	
-|5.1 |Lagrade procedurer|Ej påbörjad|4|	
-|5.2 |BLL,DAL och code behind|Ej påbörjad|8||	
-|5.3 |Presentations läger|Ej påbörjad|6||
-|7   |Dokumentation|Ej påbörjad|4||	
+|7 |Lagrade procedurer|påbörjad|3|	
+|7.1 |BLL,DAL och code behind|påbörjad|8||	
+|7.1 |Presentations läger|påbörjad|3||
+|7.1 |BLL,DAL och code behind|Ej påbörjad|3||	
+|7.1 |Presentations läger|Ej påbörjad|3||
+|7   |Dokumentation|Ej påbörjad|2||	
 |…|…|…|…|…|
 |||Summa|22||
 |||Tid sedan föregående iteration|||
-|||Tid totalt i projektet|100|94|
+|||Tid totalt i projektet|122||
