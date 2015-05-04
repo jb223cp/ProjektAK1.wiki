@@ -1,7 +1,6 @@
 ####Analys av föregående iteration
 
-Jag implementerade stort del funktionalitet som behandlar produkterna (95%). CRUD för produkterna är färdigt, och det återstår att göra mindre del av validering på klienten, paging och hur visas detaljer av en produkt. Min uppskattning är att jag behöver ett par timmar att bli färdigt med detta. Jag har gjort en del CSS som är bara för att ha bättre bild hur allt kommer att fungera. Två timmar gick på att undersöka möjligheter med bootstrap, eftersom det kommer att bli aktuell snart. Största fördel med den iteration är att jag började bedöma tiden för olika delar av arbete ganska exakt.
-
+Jag implementerade en stor del funktionalitet som behandlar produkterna (95%). CRUD för produkterna är färdigt och det återstår att göra en mindre del av validering på klienten, paging och hur detaljerna av en produkt visas. Min uppskattning är att jag behöver ett par timmar med att bli färdigt med detta. Jag har gjort en del CSS som är bara till för att få bättre bild av hur allt kommer att fungera. Två timmar gick på att undersöka möjligheter med bootstrap, eftersom det kommer att bli aktuellt snart. Största fördel med den iterationen är att jag började bedöma tiden för olika delar av arbete ganska exakt.
 ####Mål för nästa iteration
 Jag ska göra färdigt vissa detaljer med produkterna, men huvud del av nästa iteration kommer att behandla beställningar. Min plan är att försöka bli klar med beställningar och i så fall får jag en fungerande version av programmet (dåligt med fungerande).
 
