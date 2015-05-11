@@ -24,9 +24,8 @@ Jag ska göra klart allt med beställningar, göra lite mer struktur på systeme
 |6.1 |BLL,DAL och code behind|färdigt|5|3|	
 |6.1 |Presentations läger|påbörjad|5|1|
 |6.2 |BLL,DAL och code behind| färdigt|3|2|	
-|6.2 |Presentations läger|påbörjad|3|1|	
-
-|…|…|…|…|…|
+|6.2 |Presentations läger|påbörjad|3|1||	
+|…|…|…|…|…|	
 |||Summa|24|36|
 |||Tid sedan föregående iteration|164|176|
 |||Tid totalt i projektet|168|176|
