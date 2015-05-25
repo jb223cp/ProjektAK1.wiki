@@ -34,5 +34,5 @@ Ett måste är att klara allt runt beställningar.
 |9   |Dokumentation, tester|påbörjad|8||	
 |…|…|…|…|…|
 |||Summa|27||
-|||Tid sedan föregående iteration|253|280|
+|||Tid sedan föregående iteration|253||
 |||Tid totalt i projektet|219||
