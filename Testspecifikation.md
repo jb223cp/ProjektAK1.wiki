@@ -13,3 +13,23 @@
 | Rubrik  | Varukorg uppdatering - negativ utfall | 
 | Teststeg| Navigera till varukorgen, Uppdatera antalet med felaktigt värde, Trycka på knappen uppdatera|
 | Förväntat resultat |Felmeddelande visas som talar om att inmatad värde är felaktigt. | 
+
+#### 1.1	Test av användningsfall #02 
+
+| TestId |02_01 |
+|----|----------|
+| Rubrik  | Ny produkt i varukorgen - positiv utfall | 
+| Teststeg| Navigera till index sida, tryck köp vid slumpmässigt produkt|
+| Förväntat resultat | Uppdatering lyckades och varukorgen visas med en ny rad med vald produkt| 
+
+| TestId |02_02 |
+|----|----------|
+| Rubrik  | Ny produkt i varukorgen - positiv utfall | 
+| Teststeg| Navigera till index sida, tryck köp på produkt som redan finns i varukorgen|
+| Förväntat resultat |Uppdatering lyckades och varukorgen visas med produkten och antalet ökade med ett | 
+
+| TestId |02_03 |
+|----|----------|
+| Rubrik  | Ny produkt i varukorgen - negativ utfall | 
+| Teststeg| Navigera till index sida, tryck köp på produkt som redan finns i varukorgen|
+| Förväntat resultat |Ett fel sida visas | 
