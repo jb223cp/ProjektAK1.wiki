@@ -33,3 +33,17 @@
 | Rubrik  | Ny produkt i varukorgen - negativ utfall | 
 | Teststeg| Navigera till index sida, tryck köp på produkt som redan finns i varukorgen|
 | Förväntat resultat |Ett fel sida visas | 
+
+#### 1.1	Test av användningsfall #03 
+
+| TestId |03_01 |
+|----|----------|
+| Rubrik  | Status uppdatering - positiv utfall | 
+| Teststeg| Navigera till sida med beställningar, trycka på knappen "uppdatera status" på vald beställning, välj ny status, Trycka på knappen "spara"|
+| Förväntat resultat | Uppdatering lyckades och sidan visas med beställningar med uppdaterad status | 
+
+| TestId |03_02 |
+|----|----------|
+| Rubrik  | Varukorg uppdatering - negativ utfall | 
+| Teststeg| Navigera till sida med beställningar, trycka på knappen "uppdatera status" på vald beställning, välj ny status, Trycka på knappen "spara"|
+| Förväntat resultat |Felmeddelande visas som talar om att uppdatering var felaktigt. | 
