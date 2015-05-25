@@ -5,5 +5,7 @@
 | TestId |01_01 |
 |----|----------:|
 | Rubrik  | Varukorg uppdatering - positiv utfall | 
-| Teststeg| Navigera till varukorgen,Uppdatera antalet med ett heltal större än 0,Trycka på knappen uppdatera|
+| Teststeg| * Navigera till varukorgen,
+* Uppdatera antalet med ett heltal större än 0,
+* Trycka på knappen uppdatera|
 | Förväntat resultat | Uppdatering lyckades och sidan visas med meddelandet “Avtal uppdaterades!” | 
