@@ -1,9 +1,9 @@
 ####Analys av föregående iteration
 
-Jag är väldigt nöjd med den iteration. Jag implementerade 95% av allt som jag planerade i min vision. Allt runt beställningar är implementerad. Jag underskattade implementering av varukorg och det tog ganska mycket tid (speciellt eftersom jag aldrig jobbade på sättet att hela klass instans ligger i en session). På slutet blev jag nöjd med resultatet. Jag implementerade registrering av användare och implementerade olika meddelanden genom systemet. Jag har inte implementerad att lösenorden krypteras när jag sparar i databasen. Jag ska antigen fejka eller klara implementera i nästa två dagar. Det finns lite jobb runt CSS kvar, och lite mer runt dokumentation.
+Jag är väldigt nöjd med den iterationen. Jag implementerade 95 % av allt som jag planerade.. Allt runt beställningar är implementerat men jag underskattade implementeringen av varukorgen och det tog ganska mycket tid (speciellt eftersom jag aldrig har jobbat med att hela klass instansen ligger i en session). På slutet blev jag nöjd med resultatet. Jag implementerade registrering av användare och implementerade olika meddelanden genom systemet. Jag har inte implementerat att lösenorden krypteras när jag sparar i databasen. Jag ska antigen fejka eller klara implementeringen under de närmsta två dagar. Det finns lite jobb kring CSS kvar, och lite mer runt dokumentationen.
 
 ####Mål för nästa iteration
-Kraftigt förbättra dokumentation. Avklara inloggning (eller fejka). Förbereda slutlig presentation. Skriva slutligt rapport.
+Kraftigt förbättra dokumentationen. Avklara inloggning (eller fejka). Förbereda slutlig presentation och skriva slutligt rapport.
 
 ####Tidsrapport
 |Krav|Uppgift|Status|Skattad tid|Verklig tid|
