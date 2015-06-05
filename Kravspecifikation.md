@@ -53,3 +53,19 @@
 | 9  | CSS |  Färdigt |
 | 9.1  | CSS Webshop |   Färdigt |
 | 9.2  | CSS WebshopAdmin |  Färdigt |
+
+# Icke-Funktionella krav
+| Nr | Beskrivning | Status |
+|----|:------------|--------|
+| 11  | Design ska fungera responsivt | Färdigt|
+| 11.1| Webbshop ska ha 2 brytpunkter  | Färdigt|
+| 11.2| Webbadmin ska ha 1 brytpunkt  | Färdigt|
+| 11.3| Användarvänliga meddelanden ska visas genom webbshopen  | Färdigt|
+
+# Dokumentation
+| Nr | Beskrivning | Status |
+|----|:------------|--------|
+| 10  | Dokumentation och design  | Färdigt|
+| 10.1| Demontration video  | Färdigt|
+| 10.2| Presentation  | Färdigt|
+| 10.3| Slutrapporter  | Färdigt|
