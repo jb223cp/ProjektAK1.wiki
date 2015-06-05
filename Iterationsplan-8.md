@@ -23,7 +23,7 @@ Kraftigt förbättra dokumentationen. Avklara inloggning (eller fejka). Förbere
 |||Tid totalt i projektet|219|253|
 
 ###Mål
-Ett måste är att klara allt runt beställningar.
+
 
 |Krav|Uppgift|Status|Skattad tid|Verklig tid|
 |----|-------|------|----------:|----------:|	
