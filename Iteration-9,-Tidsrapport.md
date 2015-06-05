@@ -12,7 +12,7 @@ Jag har implementerat inloggning system, med password hashing (och salting), och
 |10   |Dokumentation, tester|färdigt|8|10|
 |10.1 |Demonstrations video|färdigt|3|2|
 |10.2 |Presentation|färdigt|3|6|
-|10.2 |Sluttrapporter|färdigt|2|5|	
+|10.3 |Sluttrapporter|färdigt|2|5|	
 |…|…|…|…|…|
 |||Summa|27|50|
 |||Tid sedan föregående iteration|219|253|
