@@ -8,14 +8,26 @@
 | Nr | Beskrivning | Status |
 |----|:------------|--------|
 | 1  | Sök funktion för produkter  | Färdigt |
-| 2  | Login för olika användare (administratör, kund) | påbörjad |
-| 3  | Statistik i form av olika diagram   | Ej påbörjad |
+| 1.1| Sök funktion för produkter kombinerad med filtrering  | Färdigt |
+| 2  | Login för olika användare (administratör, kund) | färdigt|
+| 2.1| Registrering av ny profil | färdigt|
+| 2.2| Kolla om Användarnamn redan finns | färdigt|
+| 2.3| Bekräfta lösenord validering | färdigt|
+| 2.4| Administration nivå inloggning och säkerhet | färdigt|
+| 3  | Statistik i form av olika diagram   | inte implementerat |
 | 4  | Filtrering                                       | Färdigt |
+| 4.1| Filtrering  efter beställning status             | Färdigt |
+| 4.2| Filtrering  efter kategori                       | Färdigt |
+| 4.3| Filtrering  efter kategori kombinerad med sök funktion | Färdigt |
+
 
 # Funktionella baskrav
 | Nr | Beskrivning | Status |
 |----|:------------|--------|
 | 5  | Information om olika egenskaper i administration ska bli möjligt att anpassa (CRUD)  | Färdigt|
+| 5.1| Uppladdning av bilderna  | Färdigt|
+| 5.2| CRUD mot produkter  | Färdigt|
+| 5.3| Beställningsdetaljer, Vy  | Färdigt|
 | 6  | Hantering av beställningar | Färdigt |
 | 6.1  | Skapa en beställning (utan användare profil) | Färdigt |
 | 6.1.1  | Spara produkter i varukorg(utan att spara i databasen) | Färdigt |
@@ -34,9 +46,10 @@
 | 7  | Hantering av produkter | Färdigt |
 | 7.1  | Hantering av produkter i WebShopAdmin | Färdigt |
 | 7.2  | Visa produkter i WebShopen | Färdigt |
-| 8  | Hantering av användare |  Nästan Färdigt |
+| 8  | Hantering av användare |  Färdigt |
 | 8.1  | Skapa användare profil | Färdigt |
-| 8.2  | CRUD mot användare i WebShopAdmin | Ej påbörjat |
-| 9  | CSS |  Nästan Färdigt |
+| 8.2  | CRUD mot användare i WebShopAdmin | Färdigt |
+| 8.3  | Mina sidor | Färdigt |
+| 9  | CSS |  Färdigt |
 | 9.1  | CSS Webshop |   Färdigt |
-| 9.2  | CSS WebshopAdmin |   Nästan Färdigt |
+| 9.2  | CSS WebshopAdmin |  Färdigt |
