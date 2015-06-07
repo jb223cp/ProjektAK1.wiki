@@ -1,4 +1,4 @@
-* [Slutrapport](Slutrapport)
+* [Postmortem Slutrapport](Slutrapport)
 * [Projektvision](Projektvision)
 * [Kravspecifikation (Project Backlog)](Kravspecifikation)
 * [Risklista](Risklista)
