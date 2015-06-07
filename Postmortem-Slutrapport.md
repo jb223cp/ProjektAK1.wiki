@@ -14,7 +14,15 @@ https://www.youtube.com/watch?v=MYZZKHTiqeQ
 
 Applikationen kan test köras:  
 
-http://vhost9.lnu.se:20081/1dv430/jb223cp  
+http://vhost9.lnu.se:20081/1dv430/jb223cp    
+
+Tillgång till administration:
+Användarnamn: admin
+Lösenord: adminlnu (case sensitive)
+Tillgång till köpen:
+Det går att registrera en profil, eller använda utan registrerad profil, men för testens skull går det att använda konto:
+Användarnamn: Jasmin
+Lösenordet: jasminlnu (case sensitive)
 
 
 ## Inledning och bakgrund
