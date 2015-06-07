@@ -33,7 +33,7 @@
 * [Testrapport](Testrapport)
 
 ## Applikationen
-* [Källkod](Kallkod)
+* [Källkod](https://github.com/1dv430/jb223cp-project)
 * [Körbar version av applikationen](http://vhost9.lnu.se:20081/1dv430/jb223cp)
 * [Arkitektur och systemdesign]
-* [Demonstrationsfilm]()
+* [Demonstrationsfilm](https://www.youtube.com/watch?v=MYZZKHTiqeQ)
