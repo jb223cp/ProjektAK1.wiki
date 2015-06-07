@@ -28,5 +28,9 @@ användningsfall #05
 
 användningsfall #06  
 01.06.2015  
+  Önskat utfall - Ja  
+  
+användningsfall #07  
+01.06.2015  
   Önskat utfall - Ja
  
