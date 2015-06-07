@@ -47,3 +47,17 @@
 | Rubrik  | Varukorg uppdatering - negativ utfall | 
 | Teststeg| Navigera till sida med beställningar, trycka på knappen "uppdatera status" på vald beställning, välj ny status, Trycka på knappen "spara"|
 | Förväntat resultat |Felmeddelande visas som talar om att uppdatering var felaktigt. | 
+
+#### 1.1	Test av användningsfall #04 
+
+| TestId |04_01 |
+|----|----------|
+| Rubrik  | Bekräfta lösenordet - positiv utfall | 
+| Teststeg| Navigera till logga in sida, trycka på knappen spara ny konto, skriva in lösenordet i motsvarande fältet, repetera samma lösenord i nästa fält. Gå vidare i formuläret|
+| Förväntat resultat | ingenting händer | 
+
+| TestId |03_02 |
+|----|----------|
+| Rubrik  | Bekräfta lösenordet - negativ utfall | 
+| Teststeg| Navigera till logga in sida, trycka på knappen spara ny konto, skriva in lösenordet i motsvarande fältet, skriva nytt lösenord i nästa fält. Gå vidare i formuläret|
+| Förväntat resultat | visas meddelandet vilket talar om att man inte har angett identiskt lösenord | 
