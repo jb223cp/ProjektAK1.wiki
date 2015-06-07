@@ -8,10 +8,14 @@
 ## Abstrakt
 
 Detta dokumentet beskriver utvecklingen av mitt projekt under de senaste 11 veckor. Min plan var att utveckla en webb-handel system med möjligheter att administrera innehålet och köpa produkterna. Efter 11 dynamiska veckor har jag insett betydelse av planering och testning. Slutprodukten motsvarar mina förväntningar (när det gäller funktionalitet) , även om jag förväntade mig implementera några extra funktioner. Produkten är en bra grund för vidareutveckling vilket var ett av mina mål med vision.
-Detaljer om produktens funktionalitet finns på demonstration video:
-https://www.youtube.com/watch?v=MYZZKHTiqeQ
-Applikationen kan test köras:
-http://vhost9.lnu.se:20081/1dv430/jb223cp
+Detaljer om produktens funktionalitet finns på demonstration video:  
+
+https://www.youtube.com/watch?v=MYZZKHTiqeQ  
+
+Applikationen kan test köras:  
+
+http://vhost9.lnu.se:20081/1dv430/jb223cp  
+
 
 ## Inledning och bakgrund
 
