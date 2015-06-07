@@ -34,6 +34,6 @@
 
 ## Applikationen
 * [Källkod](Kallkod)
-* [Körbar version av applikationen]()
+* [Körbar version av applikationen](http://vhost9.lnu.se:20081/1dv430/jb223cp)
 * [Arkitektur och systemdesign]
 * [Demonstrationsfilm]()
